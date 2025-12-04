@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>School Club Information</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='main.css'>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+
+    <style>
+        select {
+            width: 1300px;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+
+        button {
+              width: 1300px;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+            
+    </style>
+</head>
+<body>
+    <center>
+     <div class="container1">
+    <h1>OBMC School Club Information</h1>
+    </div>
+
+    <br>
+
+        <br>
+     <div class="form-flex"></div>
+                 <div class="dropdown">
+    <h2>Choose a School Club</h2>
+    <div class="styled-select">
+                    <select id="club_select" name="select">
+        <option value="science">Science Club</option>
+        <option value="math">Math Club</option>
+        <option value="ss">Social Studies Club</option>
+        <option value="cocc">Cadet Officer Candidate Course</option>
+        <option value="glee">Glee Club</option>
+        <option value="dance">Dance Club</option>
+      </select>
+            </div>
+            </div>
+            <br>    
+            
+                        <button py-click="show_club_information">Show Club Information</button>
+
+                        <br><br>
+                        <div id="club_info" style="max-width:1300px; text-align:left;"></div>
+                        <pre id = "output"></pre>
+        
+                        <!-- Load the PyScript application -->
+                        <py-script src="main.py"></py-script>
+    
+</body>
+</html>
